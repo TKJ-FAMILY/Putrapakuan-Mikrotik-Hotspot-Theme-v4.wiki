@@ -11,7 +11,8 @@ buka file putrapakuan-v4.css bagian body
 
 ### Variabel CSS
 
-`--background-default-blue: linear-gradient(20deg, rgba(0,20,87,1) 0%, rgba(9,54,120,1) 40%, rgba(62,149,255,1) 100%);
+```
+--background-default-blue: linear-gradient(20deg, rgba(0,20,87,1) 0%, rgba(9,54,120,1) 40%, rgba(62,149,255,1) 100%);
 
 --background-green: linear-gradient(20deg, rgba(0,89,115,1) 0%, rgba(8,105,159,1) 40%, rgba(6,46,240,1) 100%);
 
@@ -20,7 +21,8 @@ buka file putrapakuan-v4.css bagian body
 --background-darkblue: linear-gradient(22deg, rgba(50,0,68,1) 0%, rgba(9,15,121,1) 35%, rgba(0,212,255,1) 100%);
 
 --background-bluesea: linear-gradient(344deg, #007bc7 0%, #7cc3bc 100%);
-`
+```
+
 
 Lalu ganti gaya latar di tag body, warna default (blue).
 
